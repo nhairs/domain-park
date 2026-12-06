@@ -2,7 +2,7 @@
 
 [![PyPi](https://img.shields.io/pypi/v/domain-park.svg)](https://pypi.python.org/pypi/domain-park/)
 [![Python Versions](https://img.shields.io/pypi/pyversions/domain-park.svg)](https://github.com/nhairs/domain-park)
-[![License](https://img.shields.io/github/license/nhairs/domain-park.svg)](https://github.com/nhairs/domain-park/blob/HEAD/LICENCE)
+[![License](https://img.shields.io/github/license/nhairs/domain-park.svg)](https://github.com/nhairs/domain-park/blob/main/LICENCE)
 
 `domain-park` is an open-source DNS Name server that implements best practice `MX`, SPF, DKIM, and DMARC DNS records in order to prevent spoofing of registered but unused domain names (also known as parked domains).
 
@@ -88,9 +88,9 @@ The only development dependency is bash and docker. All actions are run within d
 I am still working through open source licencing and contributing, so not taking PRs at this point in time. Instead raise and issue and I'll try get to it as soon a feasible.
 
 ## Licence
-This project is licenced under the MIT Licence - see [`LICENCE`](https://github.com/nhairs/domain-park/blob/HEAD/LICENCE).
+This project is licenced under the MIT Licence - see [`LICENCE`](https://github.com/nhairs/domain-park/blob/main/LICENCE).
 
-This project includes other open source licenced software - see [`NOTICE`](https://github.com/nhairs/domain-park/blob/HEAD/NOTICE).
+This project includes other open source licenced software - see [`NOTICE`](https://github.com/nhairs/domain-park/blob/main/NOTICE).
 
 ## Authors
 A project by Nicholas Hairs - [www.nicholashairs.com](https://www.nicholashairs.com).
